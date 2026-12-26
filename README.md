@@ -72,6 +72,14 @@ Visitors can switch industries and adjust all four sliders (missed calls/week, a
 | **Insurance** | `insurance` | 10 | $1,200 | 300 | [Live Insurance widget](https://aireceptionists.cc/embed/missed-call-roi?vertical=insurance) |
 | **Salons & Spas** | `salons` | 12 | $150 | 300 | [Live Salon widget](https://aireceptionists.cc/embed/missed-call-roi?vertical=salons) |
 
+
+### Standalone Vertical Demo Pages (Copy-Paste Ready)
+
+- **HVAC:** [presets/hvac.html](./presets/hvac.html) ([Live demo](https://founden-bot.github.io/missed-call-roi-widget/presets/hvac.html))
+- **Dental (HIPAA BAA):** [presets/dental.html](./presets/dental.html) ([Live demo](https://founden-bot.github.io/missed-call-roi-widget/presets/dental.html))
+- **Law Firms:** [presets/law-firms.html](./presets/law-firms.html) ([Live demo](https://founden-bot.github.io/missed-call-roi-widget/presets/law-firms.html))
+- **Medspas (HIPAA BAA):** [presets/medspa.html](./presets/medspa.html) ([Live demo](https://founden-bot.github.io/missed-call-roi-widget/presets/medspa.html))
+
 ## Configuration Attributes
 
 | Attribute / Query Param | Values | Default | Notes |
