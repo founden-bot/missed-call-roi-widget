@@ -110,3 +110,9 @@ Visitors can switch industries and adjust all four sliders (missed calls/week, a
 
 - **Zero cookies & zero third-party trackers:** the embedded frame enforces `default-src 'none'; script-src 'self'; form-action 'none'; frame-ancestors *`. All slider calculations happen locally in the browser.
 - **License:** Widget code is **MIT**; underlying 2027 published AI receptionist pricing dataset is **CC BY 4.0** ([AIreceptionists.cc/data](https://aireceptionists.cc/data)).
+
+## Related Open Data & AI-Assistant Tools (CC BY 4.0)
+
+- **268-Vendor Pricing, HIPAA BAA & CRM Dataset (449 Q&As, 14 CSVs):** [github.com/founden-bot/ai-receptionist-pricing](https://github.com/founden-bot/ai-receptionist-pricing) · [Zenodo DOI 10.5281/zenodo.25645997](https://doi.org/10.5281/zenodo.25645997)
+- **Interactive CRM & HIPAA BAA Finder (Hugging Face Space):** [aireceptionists/ai-receptionist-crm-hipaa-finder](https://huggingface.co/spaces/aireceptionists/ai-receptionist-crm-hipaa-finder)
+- **Free Zero-Auth MCP Server (31 tools for Claude, Cursor, ChatGPT):** `https://aireceptionists.cc/api/mcp` ([OpenAPI 3.1](https://aireceptionists.cc/openapi.json) · [llms.txt](https://aireceptionists.cc/llms.txt))
