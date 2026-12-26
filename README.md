@@ -17,6 +17,14 @@ A free, zero-cookie, interactive **Missed-Call Revenue-Loss & AI-Receptionist RO
 <script src="https://aireceptionists.cc/widget/missed-call-roi.js" async></script>
 ```
 
+
+Pinned immutable jsDelivr CDN mirror (v1.0.0):
+
+```html
+<div data-aireceptionists-roi data-vertical="hvac" data-theme="light" data-source="your-site"></div>
+<script src="https://cdn.jsdelivr.net/gh/founden-bot/missed-call-roi-widget@v1.0.0/widget/missed-call-roi.js" async></script>
+```
+
 Also registers a native custom element:
 
 ```html
