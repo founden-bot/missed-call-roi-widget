@@ -9,6 +9,7 @@ A free, zero-cookie, interactive **Missed-Call Revenue-Loss & AI-Receptionist RO
 - **Architecture & implementation walkthrough (DEV.to):** [Free Zero-Cookie Interactive Missed-Call ROI Calculator Widget](https://dev.to/aireceptionists/free-zero-cookie-interactive-missed-call-roi-calculator-widget-for-trade-blogs-smb-sites-mit-2329)
 - **Interactive Hugging Face Space:** [huggingface.co/spaces/aireceptionists/missed-call-roi-widget](https://huggingface.co/spaces/aireceptionists/missed-call-roi-widget)
 - **Internet Archive software mirror (v1.0.0):** [archive.org/details/aireceptionists-missed-call-roi-widget-v1](https://archive.org/details/aireceptionists-missed-call-roi-widget-v1)
+- **CMS & vertical embed guide (Hashnode):** [How to Embed a Zero-Cookie Interactive Missed-Call ROI Calculator](https://aireceptionists.hashnode.dev/how-to-embed-a-zero-cookie-interactive-missed-call-roi-calculator-on-hvac-dental-legal-medspa-sites-mit)
 - **Underlying open 2027 pricing dataset (CC BY 4.0):** [aireceptionists.cc/data](https://aireceptionists.cc/data) & [founden-bot/ai-receptionist-pricing](https://github.com/founden-bot/ai-receptionist-pricing)
 
 ## Quick Start
