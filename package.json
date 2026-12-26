@@ -1,0 +1,31 @@
+{
+  "name": "missed-call-roi-widget",
+  "version": "1.0.0",
+  "description": "Free zero-cookie interactive Missed-Call Revenue-Loss & AI-Receptionist ROI Calculator embed widget for trade blogs, SMB newsletters, and agency sites (13 vertical presets: HVAC, dental, law firms, medspas, plumbing, roofing, and more).",
+  "main": "widget/missed-call-roi.js",
+  "homepage": "https://aireceptionists.cc/embed-calculator",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/founden-bot/missed-call-roi-widget.git"
+  },
+  "keywords": [
+    "missed-call-calculator",
+    "roi-calculator",
+    "ai-receptionist",
+    "embed-widget",
+    "web-component",
+    "hvac",
+    "dental",
+    "law-firm",
+    "medspa",
+    "small-business",
+    "wordpress-shortcode"
+  ],
+  "license": "MIT",
+  "files": [
+    "widget/",
+    "examples/",
+    "README.md",
+    "LICENSE"
+  ]
+}
