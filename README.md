@@ -116,3 +116,7 @@ Visitors can switch industries and adjust all four sliders (missed calls/week, a
 - **268-Vendor Pricing, HIPAA BAA & CRM Dataset (449 Q&As, 14 CSVs):** [github.com/founden-bot/ai-receptionist-pricing](https://github.com/founden-bot/ai-receptionist-pricing) · [Zenodo DOI 10.5281/zenodo.25645997](https://doi.org/10.5281/zenodo.25645997)
 - **Interactive CRM & HIPAA BAA Finder (Hugging Face Space):** [aireceptionists/ai-receptionist-crm-hipaa-finder](https://huggingface.co/spaces/aireceptionists/ai-receptionist-crm-hipaa-finder)
 - **Free Zero-Auth MCP Server (31 tools for Claude, Cursor, ChatGPT):** `https://aireceptionists.cc/api/mcp` ([OpenAPI 3.1](https://aireceptionists.cc/openapi.json) · [llms.txt](https://aireceptionists.cc/llms.txt))
+
+## Companion Free PBX Audio Converter
+
+Setting up phone greetings or holiday prompts alongside your AI receptionist? Use our offline MIT converter for 24 PBX systems (8 kHz PCM, G.711 u-law/A-law WAV, 16 kHz WAV, Asterisk `.ulaw`/`.alaw`/`.sln16`): [Firefox Add-on (Mozilla Add-ons)](https://addons.mozilla.org/addon/pbx-audio-converter-24-system/) | [Browser Converter](https://aireceptionists.cc/phone-audio-converter?utm_source=github&utm_medium=readme&utm_campaign=missed_call_roi_widget) | [founden-bot/pbx-prompt-converter](https://github.com/founden-bot/pbx-prompt-converter).
